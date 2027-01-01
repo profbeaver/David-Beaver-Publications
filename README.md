@@ -5,7 +5,7 @@ The portable source of the personal academic website is this Git repository. The
 ## Update workflow
 
 - Edit `publications_links_cleaned.yaml` for publications and their specific topic tags. The broader topic groups are defined in `build_site.py`.
-- Edit `site_templates/home.html`, `news.html`, `projects.html` or `cv.html` in the templates directory for public content. The books and publications templates use placeholders filled from the bibliography.
+- Edit `site_templates/home.html`, `news.html`, `projects.html`, `clams.html` or `cv.html` in the templates directory for public content. The books and publications templates use placeholders filled from the bibliography.
 - Edit `assets/site.css` for styling, `assets/masthead.js` for the four pool crops, and replace source photos in `assets/` as appropriate (preserve attribution and licensing).
 - Regenerate and check the site using the commands below. Publication records and the downloadable CV share a single source.
 - Review on a branch; merge reviewed changes into `master` for publishing. GitHub Pages is configured for `master`, root folder.

@@ -96,6 +96,7 @@ pages=[
     ('news','news.html','News','News, fellowships and upcoming talks by David Beaver.'),
     ('projects','projects.html','Current projects','Current research projects in semantics, pragmatics and computational linguistics.'),
     ('cv','cv.html','CV','Academic appointments, education, fellowships, research, service and downloadable CV.'),
+    ('clams','clams.html','CLaMS','Center for Language, Meaning, and Society at the University of Graz.'),
 ]
 subs={'BOOK_CARDS':book_html,'EDITED_CARDS':edited_html,'TYPE_OPTIONS':options([(x,labels.get(x,x)) for x in types]),'THEME_OPTIONS':grouped_options(),'YEAR_OPTIONS':options([(x,x) for x in years]),'PUBLICATION_COUNT':str(len(data)),'PUBLICATIONS':''.join(pubcard(p,i) for i,p in enumerate(ordered,1))}
 header=(templates/'header.html').read_text()
